@@ -1,0 +1,6 @@
+{
+  "name": "IT & Delphi Learning Engine",
+  "description": "A gamified learning platform with Feynman Arena (Theory chat with a 15th-century peasant) and Code Tournament (Delphi practical debugging).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
